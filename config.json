@@ -1,0 +1,31 @@
+{
+  "_comment": "Generic tenant portal shell. Everything tenant-specific comes from config.json at build time; nothing about any one tenant is hardcoded here. The page fetches nothing about a customer until portalGate returns allow.",
+  "tenant": {
+    "slug": "juniper-ridge-grounds",
+    "display_name": "Juniper Ridge Grounds",
+    "tagline": "Year-round property care for the Fraser Valley: lawn programs, landscaping and snow...",
+    "logo_url": "https://elsj77.github.io/sapflow-portal-demo-site/logo.png",
+    "primary_color": "#1d4ed8",
+    "accent_color": "#f97316",
+    "support_email": "hello@juniperridge.test",
+    "support_phone": "(555) 018-2245"
+  },
+  "gate": {
+    "url": "https://sincere-sap-flow-pro.base44.app/functions/portalGate",
+    "fail_closed": true,
+    "tenant": "juniper-ridge-grounds",
+    "accept_url": "https://sincere-sap-flow-pro.base44.app/functions/portalAccept",
+    "pay_url": "https://sincere-sap-flow-pro.base44.app/functions/portalPayment",
+    "addon_url": "https://sincere-sap-flow-pro.base44.app/functions/portalAddon",
+    "book_url": "https://sincere-sap-flow-pro.base44.app/functions/portalBook"
+  },
+  "season": "",
+  "portal": {
+    "installments_min_total": 0
+  },
+  "terms": {
+    "url": "",
+    "version": "",
+    "required": false
+  }
+}
