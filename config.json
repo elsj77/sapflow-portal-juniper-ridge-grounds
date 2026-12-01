@@ -1,4 +1,5 @@
 {
+  "template_version": "tpl-ad02a8332b57",
   "_comment": "Generic tenant portal shell. Everything tenant-specific comes from config.json at build time; nothing about any one tenant is hardcoded here. The page fetches nothing about a customer until portalGate returns allow.",
   "tenant": {
     "slug": "juniper-ridge-grounds",
@@ -8,7 +9,8 @@
     "primary_color": "#1d4ed8",
     "accent_color": "#f97316",
     "support_email": "hello@juniperridge.test",
-    "support_phone": "(555) 018-2245"
+    "support_phone": "(555) 018-2245",
+    "tax_label": ""
   },
   "gate": {
     "url": "https://sincere-sap-flow-pro.base44.app/functions/portalGate",
